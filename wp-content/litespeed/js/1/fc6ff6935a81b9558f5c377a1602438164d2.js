@@ -1,0 +1,2 @@
+(function($){"use strict";var MASCOTSWITCHER={};var $document=$(document);var $document_body=$(document.body);var $window=$(window);var $html=$('html');var $body=$('body');MASCOTSWITCHER.initialize={init:function(){MASCOTSWITCHER.initialize.TM_demoSwitcher()},TM_demoSwitcher:function(){return;},};MASCOTSWITCHER.documentOnReady={init:function(){MASCOTSWITCHER.initialize.init()}};$document.ready(MASCOTSWITCHER.documentOnReady.init)})(jQuery)
+;

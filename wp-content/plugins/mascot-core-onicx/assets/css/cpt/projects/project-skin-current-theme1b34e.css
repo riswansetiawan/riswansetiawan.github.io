@@ -1,0 +1,166 @@
+.tm-sc-projects .cat-list {
+  list-style: none;
+  margin: 0;
+}
+.tm-sc-projects .cat-list li {
+  display: inline;
+  color: #aaa;
+  margin-right: 7px;
+  font-size: 13px;
+}
+.tm-sc-projects .cat-list li a {
+  color: #aaa;
+  text-transform: capitalize;
+  transition: all 0.3s ease-in-out;
+}
+.tm-sc-projects .cat-list li:last-child span {
+  display: none;
+}
+
+.projects-current-theme1 .inner-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 30px;
+}
+.projects-current-theme1 .inner-box:before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform: scaleY(0);
+  opacity: 0;
+  transform-origin: bottom;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(47, 59, 167, 0) 0%, #6b43e3 78%);
+  transition: all 300ms ease;
+  z-index: 1;
+}
+.projects-current-theme1 .inner-box:after {
+  content: "";
+  position: absolute;
+  top: 18px;
+  left: 17px;
+  right: 17px;
+  bottom: 17px;
+  transform: scale(0);
+  opacity: 0;
+  border-radius: 20px 100px 20px 100px;
+  border: 2px solid #fff;
+  transition: all 500ms ease;
+}
+.projects-current-theme1 .inner-box .image-box {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.projects-current-theme1 .inner-box .image {
+  position: relative;
+  width: 100%;
+  margin-bottom: 0;
+  height: 100%;
+}
+.projects-current-theme1 .inner-box .image img {
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+  object-fit: cover;
+  transition: all 300ms ease;
+}
+.projects-current-theme1 .inner-box .content-box {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 25px 30px;
+  z-index: 3;
+}
+.projects-current-theme1 .inner-box .content-box .cat-list {
+  position: relative;
+  padding: 0px 10px;
+  border-radius: 100px;
+  display: inline-block;
+  background-color: var(--theme-color-white);
+  margin-bottom: 5px;
+  transform: translateY(15px);
+  opacity: 0;
+  transition: all 300ms ease;
+}
+.projects-current-theme1 .inner-box .content-box .cat-list li {
+  position: relative;
+  font-size: 14px;
+  line-height: 1em;
+  margin-bottom: 0;
+  font-weight: 600;
+  background: var(--gradient-1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  text-transform: uppercase;
+  margin: 0 auto;
+}
+.projects-current-theme1 .inner-box .content-box .title {
+  position: relative;
+  display: block;
+  color: #fff;
+  text-transform: capitalize;
+  transform: translateY(15px);
+  opacity: 0;
+  transition: all 300ms ease;
+}
+.projects-current-theme1 .inner-box .content-box .title:hover {
+  color: #fff;
+}
+.projects-current-theme1 .inner-box .content-box .title:hover a {
+  color: #fff;
+}
+.projects-current-theme1 .inner-box .readmore {
+  position: absolute;
+  top: 21px;
+  right: 17px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  font-size: 20px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: scale(0);
+  opacity: 0;
+  background-color: var(--theme-color3);
+  transition: all 300ms ease;
+  z-index: 3;
+}
+
+.tm-sc-projects .swiper-slide-active .projects-current-theme1 .inner-box:before,
+.tm-sc-projects .swiper-slide-duplicate-active .projects-current-theme1 .inner-box:before {
+  transform: scaleY(1);
+  opacity: 1;
+  transition-delay: 0.2s;
+}
+.tm-sc-projects .swiper-slide-active .projects-current-theme1 .inner-box:after,
+.tm-sc-projects .swiper-slide-duplicate-active .projects-current-theme1 .inner-box:after {
+  transform: scale(1);
+  opacity: 1;
+  transition-delay: 1s;
+}
+.tm-sc-projects .swiper-slide-active .projects-current-theme1 .inner-box .content-box .cat-list,
+.tm-sc-projects .swiper-slide-duplicate-active .projects-current-theme1 .inner-box .content-box .cat-list {
+  transform: translateY(0);
+  opacity: 1;
+  transition-delay: 0.4s;
+}
+.tm-sc-projects .swiper-slide-active .projects-current-theme1 .inner-box .content-box .title,
+.tm-sc-projects .swiper-slide-duplicate-active .projects-current-theme1 .inner-box .content-box .title {
+  transform: translateY(0);
+  opacity: 1;
+  transition-delay: 0.6s;
+}
+.tm-sc-projects .swiper-slide-active .projects-current-theme1 .inner-box .readmore,
+.tm-sc-projects .swiper-slide-duplicate-active .projects-current-theme1 .inner-box .readmore {
+  transform: scale(1);
+  opacity: 1;
+  transition-delay: 0.8s;
+}
