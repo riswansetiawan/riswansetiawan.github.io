@@ -3901,16 +3901,34 @@
         }
 
         .site-brand img.logo-default,
+        .site-brand img.logo-mobile-version,
         .elementor-widget-tm-ele-site-logo img {
             height: 44px !important;
             width: auto !important;
             max-width: 230px !important;
-            display: inline-block !important;
         }
 
         .site-brand {
             display: inline-flex !important;
             align-items: center !important;
+        }
+
+        @media (max-width: 1024px) {
+            header#header .tm-header-branding .menuzord-brand .logo-default,
+            header#header #elementor-header-top-sticky {
+                display: none !important;
+            }
+
+            header#header .tm-header-branding .menuzord-brand .logo-mobile-version {
+                display: inline-block !important;
+            }
+        }
+
+        @media (min-width: 1025px) {
+            header#header #elementor-header-top-mobile,
+            header#header .menuzord-brand .logo-mobile-version {
+                display: none !important;
+            }
         }
 
         .menuzord-menu>li>a {
